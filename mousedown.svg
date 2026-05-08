@@ -1,21 +1,47 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" xmlns:bx="https://boxy-svg.com">
   <defs>
-    <linearGradient id="gradient-1" bx:pinned="true">
+    <linearGradient 
+      id="gradient-1" 
+      bx:pinned="true"
+      >
       <title>Metal Gradient</title>
       <stop offset="0.075" style="stop-color: rgb(54, 54, 54);"></stop>
       <stop offset="0.36" style="stop-color: rgb(255, 255, 255);"></stop>
       <stop offset="0.448" style="stop-color: rgb(229, 229, 229);"></stop>
       <stop offset="0.818" style="stop-color: rgb(54, 54, 54);"></stop>
     </linearGradient>
-    <linearGradient id="gradient-1-1" href="#gradient-1" gradientUnits="userSpaceOnUse" x1="242.118" y1="108.59" x2="242.118" y2="367.564" gradientTransform="matrix(2.171277, 0, 0, 1.502924, 0.0006, 0.000525)"></linearGradient>
-    <mask id="mask-0">
-      <path style="stroke: rgb(0, 0, 0); fill: rgb(255, 255, 255); stroke-width: 0px;" d="M 58.019 75.712 C 149.461 87.114 224.162 78.2 300.053 58.022 C 308.192 94.452 405.569 162.324 454.933 193.812 C 404.777 221.091 366.245 270.75 350.261 351.214 C355.504 337.381 173.62 264.96 125.719 293.079 C140.814 200.256 129.407 161.396 50.071 86.265 L 230.76 164.735 C 225.05 208.329 290.737 131.041 237.448 152.688 L58.019 75.712 Z" ></path>
+    <linearGradient id="gradient-1-1" href="#gradient-1" gradientUnits="userSpaceOnUse" x1="242.118" y1="108.59" x2="242.118" y2="367.564" gradientTransform="translate(0, -250) rotate(20) matrix(2.171277, 0, 0, 1.502924, 0.0006, 0.000525)"></linearGradient>
+    <mask id="mask-0" maskUnits="userSpaceOnUse" x="0" y="0" width="500" height="500">
+      <path style="stroke: rgb(0, 0, 0); fill: rgb(255, 255, 255); stroke-width: 0px;" d="
+M 58.019 75.712
+C 149.461 87.114
+224.162 78.2
+300.053 58.022
+C 308.192 94.452
+405.569 162.324
+454.933 193.812
+C 404.777 221.091
+366.245 270.75
+350.261 351.214
+C355.504 337.381
+173.62 264.96
+125.719 293.079
+C140.814 200.256
+129.407 161.396
+50.071 86.265
+L 230.76 164.735
+C 225.05 208.329
+290.737 131.041
+237.448 152.688
+L58.019 75.712
+Z
+      "></path>
     </mask>
     <bx:export>
       <bx:file format="svg"></bx:file>
     </bx:export>
   </defs>
-  <rect x="111.655" y="163.202" width="828.09" height="389.217" style="stroke: rgb(0, 0, 0); fill: url(#gradient-1-1); mask: url(#mask-0); transform-origin: 525.706px 357.811px 0px;" transform="matrix(0.87462, 0.48481, -0.48481, 0.87462, -286.737834, -155.803709)"></rect>
+  <rect x="0" y="0" width="500" height="500" style="stroke: none; fill: url(#gradient-1-1); mask: url(#mask-0);"></rect>
   <path style="stroke: rgb(0, 0, 0); fill: rgba(255, 255, 255, 0); paint-order: fill; stroke-width: 4px;" d="
 M 58.019 75.712
 C 149.461 87.114
