@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" xmlns:bx="https://boxy-svg.com">
+  <defs>
+    <linearGradient id="gradient-1" bx:pinned="true">
+      <title>Metal Gradient</title>
+      <stop offset="0.075" style="stop-color: rgb(54, 54, 54);"></stop>
+      <stop offset="0.36" style="stop-color: rgb(255, 255, 255);"></stop>
+      <stop offset="0.448" style="stop-color: rgb(229, 229, 229);"></stop>
+      <stop offset="0.818" style="stop-color: rgb(54, 54, 54);"></stop>
+    </linearGradient>
+    <linearGradient id="gradient-1-1" href="#gradient-1" gradientUnits="userSpaceOnUse" x1="242.118" y1="108.59" x2="242.118" y2="367.564" gradientTransform="matrix(2.171277, 0, 0, 1.502924, 0.0006, 0.000525)"></linearGradient>
+    <mask id="mask-0">
+      <path style="stroke: rgb(0, 0, 0); fill: rgb(255, 255, 255); stroke-width: 0px;" d="M 60.825 412.652 C 168.406 434.236 252.447 430.902 335.483 414.723 C 352.524 457.377 478.835 544.463 542.251 585.252 C 490.313 611.983 456.462 665.531 455.04 756.601 C 458.154 741.176 233.685 641.032 184.517 668.937 C 182.311 563.571 160.999 517.818 53.909 424.054 L 278.278 531.045 C 280.901 580.658 340.161 497.845 283.431 517.808 L 60.825 412.652 Z" transform="matrix(0.87462, -0.48481, 0.48481, 0.87462, 0, 0)"></path>
+    </mask>
+    <bx:export>
+      <bx:file format="svg"></bx:file>
+    </bx:export>
+  </defs>
+  <rect x="111.655" y="163.202" width="828.09" height="389.217" style="stroke: rgb(0, 0, 0); fill: url(#gradient-1-1); mask: url(#mask-0); transform-origin: 525.706px 357.811px 0px;" transform="matrix(0.87462, 0.48481, -0.48481, 0.87462, -286.737834, -155.803709)"></rect>
+  <path style="stroke: rgb(0, 0, 0); fill: rgba(255, 255, 255, 0); paint-order: fill; stroke-width: 4px;" d="M 13.523 46.773 C 121.104 68.357 205.145 65.023 288.181 48.843 C 305.222 91.498 431.533 178.584 494.949 219.373 C 443.011 246.104 409.16 299.652 407.738 390.722 C 410.852 375.297 186.383 275.153 137.215 303.058 C 135.009 197.692 113.697 151.939 6.607 58.175 L 230.976 165.166 C 233.599 214.779 292.859 131.966 236.129 151.929 L 13.523 46.773 Z"></path>
+</svg>
